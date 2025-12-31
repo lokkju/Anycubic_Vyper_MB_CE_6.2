@@ -163,3 +163,6 @@ __pycache__
 tags
 *.logs
 *.bak
+
+# Dagger build output
+/output/

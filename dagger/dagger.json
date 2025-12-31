@@ -1,0 +1,6 @@
+{
+  "name": "vyper-firmware",
+  "sdk": "python",
+  "source": "src/main",
+  "engineVersion": "v0.18.2"
+}
